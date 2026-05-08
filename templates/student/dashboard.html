@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/dashboard.css') }}">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+    <h2>Student Panel</h2>
+
+    <ul>
+        <li>Dashboard</li>
+        <li>Attendance</li>
+        <li>Results</li>
+        <li>Assignments</li>
+        <li>Fees</li>
+    </ul>
+
+</div>
+
+<div class="main-content">
+
+    <h1>Welcome Student</h1>
+
+    <div class="cards">
+
+        <div class="dashboard-card">
+            <h3>Attendance</h3>
+            <p>85%</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Assignments</h3>
+            <p>4 Pending</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Fees</h3>
+            <p>₹0 Due</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
